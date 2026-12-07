@@ -1,5 +1,5 @@
 {
-  "name": "ecr-r-web",
+  "name": "ecr-r-attachment-questionnaire",
   "version": "0.1.0",
   "description": "Web version of the ECR-R adult attachment questionnaire (en and pt-BR). Runs fully in the browser.",
   "private": true,

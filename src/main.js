@@ -6,7 +6,7 @@ import { planeSvg } from './chart.js';
 
 const STATE_KEY = 'ecr-r-web:state:v1';
 const SOURCE_URL = 'https://labs.psychology.illinois.edu/~rcfraley/measures/ecrritems.htm';
-const REPO_URL = 'https://github.com/vicleme/ecr-r-web';
+const REPO_URL = 'https://github.com/vicleme/ecr-r-attachment-questionnaire';
 
 const app = document.getElementById('app');
 
@@ -291,7 +291,7 @@ async function copySummary(btn) {
 function downloadAnswers() {
   const { anxiety, avoidance } = score(state.answers);
   const payload = {
-    tool: 'ecr-r-web',
+    tool: 'ecr-r-attachment-questionnaire',
     instrument: 'ECR-R (Fraley, Waller & Brennan, 2000)',
     date: new Date().toISOString(),
     language: getLang(),
