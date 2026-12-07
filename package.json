@@ -1,0 +1,16 @@
+{
+  "name": "ecr-r-web",
+  "version": "0.1.0",
+  "description": "Web version of the ECR-R adult attachment questionnaire (en and pt-BR). Runs fully in the browser.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}

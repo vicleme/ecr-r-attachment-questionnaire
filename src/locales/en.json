@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "name": "English",
+    "short": "EN"
+  },
+  "ui": {
+    "title": "Attachment questionnaire",
+    "subtitle": "ECR-R, Experiences in Close Relationships, Revised",
+    "introLead": "36 statements about how you experience close romantic relationships. It takes about 10 minutes and the result is two scores: attachment-related anxiety and attachment-related avoidance.",
+    "instructions": "The statements below concern how you feel in emotionally intimate relationships. We are interested in how you generally experience relationships, not just in what is happening in a current relationship. Rate how much you agree or disagree with each statement.",
+    "noticeTitle": "Before you start",
+    "notices": [
+      "This is a self-report snapshot, not a diagnosis, and it does not replace a professional assessment.",
+      "Your answers never leave your device. Nothing is sent to a server. Progress is kept only in your browser so you can resume.",
+      "Answer quickly and honestly, based on how you usually feel, not on one relationship or one day."
+    ],
+    "shuffleLabel": "Shuffle the order of the statements",
+    "start": "Start",
+    "resume": "Resume where I stopped",
+    "back": "Back",
+    "next": "Next",
+    "seeResult": "See my result",
+    "progress": "Statement {current} of {total}",
+    "scaleLow": "Strongly disagree",
+    "scaleHigh": "Strongly agree",
+    "scaleNumberLabel": "{n} of 7",
+    "resultTitle": "Your result",
+    "resultLead": "These are your two average scores on a 1 to 7 scale. Higher means more of that dimension.",
+    "dimensions": {
+      "anxiety": {
+        "name": "Attachment-related anxiety",
+        "short": "Anxiety",
+        "about": "How much you worry about whether partners will be available, responsive and keep caring about you."
+      },
+      "avoidance": {
+        "name": "Attachment-related avoidance",
+        "short": "Avoidance",
+        "about": "How uncomfortable you are with closeness, opening up and depending on partners."
+      }
+    },
+    "levels": {
+      "low": "Lower",
+      "moderate": "Middle",
+      "high": "Higher"
+    },
+    "readings": {
+      "anxiety": {
+        "low": "You tend to feel fairly confident that partners will stay and care, and you rarely worry about being abandoned.",
+        "moderate": "You sit near the middle: some worry about being cared for and left, but it is not what dominates your relationships.",
+        "high": "You tend to worry about whether partners will stay and care, and you may be quite alert to signs of distance."
+      },
+      "avoidance": {
+        "low": "You tend to feel comfortable with closeness, opening up and relying on partners.",
+        "moderate": "You sit near the middle: closeness and depending on others feel fine in some situations and uncomfortable in others.",
+        "high": "You tend to value independence and may feel uncomfortable with a lot of closeness, opening up or depending on partners."
+      }
+    },
+    "chartTitle": "Where you fall on the two dimensions",
+    "axisAvoidance": "Avoidance",
+    "axisAnxiety": "Anxiety",
+    "chartAlt": "Plot with avoidance on the horizontal axis and anxiety on the vertical axis. Your point is at avoidance {avoidance} and anxiety {anxiety}.",
+    "chartYou": "You",
+    "regionsTitle": "Closest region",
+    "regionsIntro": "A common way to talk about the plane is to split it into four regions around the midpoint. This is a simplification, so treat the label loosely.",
+    "regions": {
+      "secure": {
+        "name": "Secure",
+        "text": "Low anxiety and low avoidance: comfort with closeness and confidence in partners."
+      },
+      "preoccupied": {
+        "name": "Anxious (preoccupied)",
+        "text": "High anxiety and low avoidance: a strong wish for closeness together with worry about it being returned."
+      },
+      "dismissing": {
+        "name": "Avoidant (dismissing)",
+        "text": "Low anxiety and high avoidance: self-reliance and a preference for emotional distance."
+      },
+      "fearful": {
+        "name": "Fearful-avoidant",
+        "text": "High anxiety and high avoidance: wanting closeness while also finding it uncomfortable or frightening. In adult attachment this is sometimes called disorganized."
+      }
+    },
+    "boundaryNote": "At least one of your scores is close to the midpoint, so the region label is especially uncertain. The two scores say more than the label.",
+    "caveatsTitle": "How to read this",
+    "caveats": [
+      "This is how you see yourself in close relationships right now. It can change with context, with the partner and over time.",
+      "Research suggests attachment is better described by the two continuous scores than by fixed types.",
+      "The cutoffs and the four regions here are illustrative, not clinical. There are no official cutoffs for the ECR-R.",
+      "If these results are weighing on you, consider talking to a psychologist, ideally one familiar with attachment theory."
+    ],
+    "copy": "Copy summary",
+    "copied": "Copied",
+    "download": "Download answers (JSON)",
+    "print": "Print",
+    "restart": "Start over",
+    "confirmRestart": "Start over and discard your current answers?",
+    "summaryHeader": "ECR-R result",
+    "summaryLine": "{name}: {value} ({level})",
+    "footerInstrument": "Instrument: Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory analysis of self-report measures of adult attachment. Journal of Personality and Social Psychology, 78, 350-365.",
+    "footerTranslation": "The Portuguese (pt-BR) version is an unofficial translation and has not been psychometrically validated.",
+    "footerSource": "Original items and scoring information",
+    "footerCode": "Source code (MIT)",
+    "langLabel": "Language"
+  },
+  "items": [
+    "I'm afraid that I will lose my partner's love.",
+    "I often worry that my partner will not want to stay with me.",
+    "I often worry that my partner doesn't really love me.",
+    "I worry that romantic partners won't care about me as much as I care about them.",
+    "I often wish that my partner's feelings for me were as strong as my feelings for him or her.",
+    "I worry a lot about my relationships.",
+    "When my partner is out of sight, I worry that he or she might become interested in someone else.",
+    "When I show my feelings for romantic partners, I'm afraid they will not feel the same about me.",
+    "I rarely worry about my partner leaving me.",
+    "My romantic partner makes me doubt myself.",
+    "I do not often worry about being abandoned.",
+    "I find that my partner(s) don't want to get as close as I would like.",
+    "Sometimes romantic partners change their feelings about me for no apparent reason.",
+    "My desire to be very close sometimes scares people away.",
+    "I'm afraid that once a romantic partner gets to know me, he or she won't like who I really am.",
+    "It makes me mad that I don't get the affection and support I need from my partner.",
+    "I worry that I won't measure up to other people.",
+    "My partner only seems to notice me when I'm angry.",
+    "I prefer not to show a partner how I feel deep down.",
+    "I feel comfortable sharing my private thoughts and feelings with my partner.",
+    "I find it difficult to allow myself to depend on romantic partners.",
+    "I am very comfortable being close to romantic partners.",
+    "I don't feel comfortable opening up to romantic partners.",
+    "I prefer not to be too close to romantic partners.",
+    "I get uncomfortable when a romantic partner wants to be very close.",
+    "I find it relatively easy to get close to my partner.",
+    "It's not difficult for me to get close to my partner.",
+    "I usually discuss my problems and concerns with my partner.",
+    "It helps to turn to my romantic partner in times of need.",
+    "I tell my partner just about everything.",
+    "I talk things over with my partner.",
+    "I am nervous when partners get too close to me.",
+    "I feel comfortable depending on romantic partners.",
+    "I find it easy to depend on romantic partners.",
+    "It's easy for me to be affectionate with my partner.",
+    "My partner really understands me and my needs."
+  ]
+}

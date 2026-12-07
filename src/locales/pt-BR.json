@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "name": "Português (Brasil)",
+    "short": "PT"
+  },
+  "ui": {
+    "title": "Questionário de apego",
+    "subtitle": "ECR-R, Experiências em Relacionamentos Próximos, Revisado",
+    "introLead": "36 afirmações sobre como você vive relacionamentos amorosos próximos. Leva cerca de 10 minutos e o resultado são duas notas: ansiedade de apego e evitação de apego.",
+    "instructions": "As afirmações abaixo tratam de como você se sente em relacionamentos emocionalmente íntimos. O que interessa é como você costuma vivenciar os relacionamentos, não só o que acontece em um relacionamento atual. Indique o quanto você concorda ou discorda de cada afirmação.",
+    "noticeTitle": "Antes de começar",
+    "notices": [
+      "Este é um retrato baseado no seu autorrelato, não um diagnóstico, e não substitui uma avaliação profissional.",
+      "Suas respostas não saem do seu dispositivo. Nada é enviado a um servidor. O progresso fica guardado só no seu navegador, para você poder retomar.",
+      "Responda rápido e com sinceridade, pensando em como você costuma se sentir, e não em um relacionamento ou em um dia específico."
+    ],
+    "shuffleLabel": "Embaralhar a ordem das afirmações",
+    "start": "Começar",
+    "resume": "Retomar de onde parei",
+    "back": "Voltar",
+    "next": "Próxima",
+    "seeResult": "Ver meu resultado",
+    "progress": "Afirmação {current} de {total}",
+    "scaleLow": "Discordo totalmente",
+    "scaleHigh": "Concordo totalmente",
+    "scaleNumberLabel": "{n} de 7",
+    "resultTitle": "Seu resultado",
+    "resultLead": "Estas são as suas duas médias em uma escala de 1 a 7. Quanto maior, mais dessa dimensão.",
+    "dimensions": {
+      "anxiety": {
+        "name": "Ansiedade de apego",
+        "short": "Ansiedade",
+        "about": "O quanto você se preocupa se parceiros(as) estarão disponíveis, receptivos(as) e continuarão se importando com você."
+      },
+      "avoidance": {
+        "name": "Evitação de apego",
+        "short": "Evitação",
+        "about": "O quanto você se sente desconfortável com proximidade, com se abrir e com depender de parceiros(as)."
+      }
+    },
+    "levels": {
+      "low": "Mais baixa",
+      "moderate": "Intermediária",
+      "high": "Mais alta"
+    },
+    "readings": {
+      "anxiety": {
+        "low": "Você costuma se sentir bastante confiante de que parceiros(as) vão ficar e se importar, e raramente se preocupa em ser abandonado(a).",
+        "moderate": "Você está perto do meio: existe alguma preocupação em ser cuidado(a) e em ser deixado(a), mas isso não domina seus relacionamentos.",
+        "high": "Você costuma se preocupar se parceiros(as) vão ficar e se importar, e pode ficar bastante atento(a) a sinais de distanciamento."
+      },
+      "avoidance": {
+        "low": "Você costuma se sentir à vontade com proximidade, com se abrir e com contar com parceiros(as).",
+        "moderate": "Você está perto do meio: proximidade e depender dos outros são tranquilos em algumas situações e desconfortáveis em outras.",
+        "high": "Você costuma valorizar a independência e pode se sentir desconfortável com muita proximidade, com se abrir ou com depender de parceiros(as)."
+      }
+    },
+    "chartTitle": "Onde você fica nas duas dimensões",
+    "axisAvoidance": "Evitação",
+    "axisAnxiety": "Ansiedade",
+    "chartAlt": "Gráfico com a evitação no eixo horizontal e a ansiedade no eixo vertical. Seu ponto está em evitação {avoidance} e ansiedade {anxiety}.",
+    "chartYou": "Você",
+    "regionsTitle": "Região mais próxima",
+    "regionsIntro": "Uma forma comum de falar sobre esse plano é dividi-lo em quatro regiões em torno do ponto médio. É uma simplificação, então leve o rótulo com leveza.",
+    "regions": {
+      "secure": {
+        "name": "Seguro",
+        "text": "Ansiedade baixa e evitação baixa: conforto com proximidade e confiança nos(as) parceiros(as)."
+      },
+      "preoccupied": {
+        "name": "Ansioso (preocupado)",
+        "text": "Ansiedade alta e evitação baixa: desejo forte de proximidade junto com preocupação de que ele não seja correspondido."
+      },
+      "dismissing": {
+        "name": "Evitativo (desligado)",
+        "text": "Ansiedade baixa e evitação alta: autossuficiência e preferência por distância emocional."
+      },
+      "fearful": {
+        "name": "Temeroso-evitativo",
+        "text": "Ansiedade alta e evitação alta: querer proximidade e, ao mesmo tempo, achá-la desconfortável ou assustadora. No apego adulto, isso às vezes é chamado de desorganizado."
+      }
+    },
+    "boundaryNote": "Pelo menos uma das suas notas está perto do ponto médio, então o rótulo da região é especialmente incerto. As duas notas dizem mais do que o rótulo.",
+    "caveatsTitle": "Como ler isto",
+    "caveats": [
+      "Este é o modo como você se vê nos relacionamentos próximos agora. Pode mudar com o contexto, com a pessoa e com o tempo.",
+      "A pesquisa sugere que o apego é mais bem descrito pelas duas notas contínuas do que por tipos fixos.",
+      "Os pontos de corte e as quatro regiões aqui são ilustrativos, não clínicos. Não existem pontos de corte oficiais para o ECR-R.",
+      "Se esses resultados estiverem pesando, considere conversar com um(a) psicólogo(a), de preferência alguém que conheça a teoria do apego."
+    ],
+    "copy": "Copiar resumo",
+    "copied": "Copiado",
+    "download": "Baixar respostas (JSON)",
+    "print": "Imprimir",
+    "restart": "Recomeçar",
+    "confirmRestart": "Recomeçar e descartar as respostas atuais?",
+    "summaryHeader": "Resultado do ECR-R",
+    "summaryLine": "{name}: {value} ({level})",
+    "footerInstrument": "Instrumento: Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory analysis of self-report measures of adult attachment. Journal of Personality and Social Psychology, 78, 350-365.",
+    "footerTranslation": "A versão em português (pt-BR) é uma tradução não oficial e não passou por validação psicométrica.",
+    "footerSource": "Itens originais e informações de pontuação",
+    "footerCode": "Código-fonte (MIT)",
+    "langLabel": "Idioma"
+  },
+  "items": [
+    "Tenho medo de perder o amor do(a) meu(minha) parceiro(a).",
+    "Com frequência me preocupo que meu(minha) parceiro(a) não queira ficar comigo.",
+    "Com frequência me preocupo que meu(minha) parceiro(a) não me ame de verdade.",
+    "Me preocupo que parceiros(as) amorosos(as) não se importem comigo tanto quanto eu me importo com eles(as).",
+    "Muitas vezes eu gostaria que os sentimentos do(a) meu(minha) parceiro(a) por mim fossem tão fortes quanto os meus por ele(a).",
+    "Me preocupo muito com os meus relacionamentos.",
+    "Quando meu(minha) parceiro(a) está fora das minhas vistas, me preocupo que ele(a) possa se interessar por outra pessoa.",
+    "Quando demonstro meus sentimentos a parceiros(as) amorosos(as), tenho medo de que eles(as) não sintam o mesmo por mim.",
+    "Raramente me preocupo com a possibilidade de meu(minha) parceiro(a) me deixar.",
+    "Meu(minha) parceiro(a) amoroso(a) me faz duvidar de mim mesmo(a).",
+    "Não me preocupo com frequência com a possibilidade de ser abandonado(a).",
+    "Percebo que meus parceiros(as) não querem se aproximar tanto quanto eu gostaria.",
+    "Às vezes parceiros(as) amorosos(as) mudam o que sentem por mim sem nenhum motivo aparente.",
+    "Meu desejo de ficar muito próximo(a) às vezes afasta as pessoas.",
+    "Tenho medo de que, quando um(a) parceiro(a) amoroso(a) me conhecer de verdade, ele(a) não goste de quem eu realmente sou.",
+    "Me irrita não receber o carinho e o apoio de que preciso do(a) meu(minha) parceiro(a).",
+    "Me preocupo em não estar à altura das outras pessoas.",
+    "Meu(minha) parceiro(a) só parece me notar quando estou com raiva.",
+    "Prefiro não mostrar ao(à) meu(minha) parceiro(a) como me sinto lá no fundo.",
+    "Me sinto à vontade para compartilhar meus pensamentos e sentimentos íntimos com meu(minha) parceiro(a).",
+    "Acho difícil me permitir depender de parceiros(as) amorosos(as).",
+    "Me sinto muito à vontade ficando próximo(a) de parceiros(as) amorosos(as).",
+    "Não me sinto à vontade para me abrir com parceiros(as) amorosos(as).",
+    "Prefiro não ficar muito próximo(a) de parceiros(as) amorosos(as).",
+    "Fico desconfortável quando um(a) parceiro(a) amoroso(a) quer muita proximidade.",
+    "Acho relativamente fácil me aproximar do(a) meu(minha) parceiro(a).",
+    "Não é difícil para mim me aproximar do(a) meu(minha) parceiro(a).",
+    "Normalmente converso com meu(minha) parceiro(a) sobre meus problemas e preocupações.",
+    "Ajuda recorrer ao(à) meu(minha) parceiro(a) amoroso(a) nos momentos de necessidade.",
+    "Conto quase tudo para meu(minha) parceiro(a).",
+    "Converso as coisas com meu(minha) parceiro(a).",
+    "Fico nervoso(a) quando parceiros(as) chegam perto demais de mim.",
+    "Me sinto à vontade dependendo de parceiros(as) amorosos(as).",
+    "Acho fácil depender de parceiros(as) amorosos(as).",
+    "É fácil para mim ser carinhoso(a) com meu(minha) parceiro(a).",
+    "Meu(minha) parceiro(a) realmente me entende e entende minhas necessidades."
+  ]
+}
